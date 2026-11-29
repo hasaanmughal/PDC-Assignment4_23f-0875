@@ -1,0 +1,21 @@
+PDC Assignment 4 - MPI and Python Test Evidence
+
+1A_message_chain: 4 processes
+Command: mpirun --oversubscribe -np 4 Q1_Ring_Communication/1A_message_chain
+Evidence: screenshots/1A_message_chain_np4.txt
+Status: PASS - final value 94 and all four processes participated
+
+1B_ring_communication: 1, 3, and 4 processes
+Commands:
+  mpirun --oversubscribe -np 1 Q1_Ring_Communication/1B_ring_communication
+  mpirun --oversubscribe -np 3 Q1_Ring_Communication/1B_ring_communication
+  mpirun --oversubscribe -np 4 Q1_Ring_Communication/1B_ring_communication
+Evidence: screenshots/1B_ring_communication_np4.txt
+Status: PASS - ring sums 0, 3, and 6 for 1, 3, and 4 processes
+
+2A_mpi_broadcast: 2 and 4 processes
+Commands:
+  mpirun --oversubscribe -np 2 Q2_Collective_Operations/2A_mpi_broadcast
+  mpirun --oversubscribe -np 4 Q2_Collective_Operations/2A_mpi_broadcast
+Evidence: screenshots/2A_mpi_broadcast_np4.txt
+Status: PASS - process 0 broadcast 100 successfully to every process

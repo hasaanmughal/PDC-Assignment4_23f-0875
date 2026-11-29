@@ -1,0 +1,5 @@
+Process 0: broadcasting value 100 to 4 processes
+Process 0: received broadcast value 100
+Process 1: received broadcast value 100
+Process 2: received broadcast value 100
+Process 3: received broadcast value 100

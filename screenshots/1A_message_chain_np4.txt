@@ -1,0 +1,7 @@
+Command: mpirun --oversubscribe -np 4 Q1_Ring_Communication/1A_message_chain
+Process 0: sent 42 to Process 1
+Process 1: received 42
+Process 1: sent 84 to Process 2
+Process 2: received 84
+Process 2: sent 94 to Process 3
+Process 3: final value = 94

@@ -1,0 +1,8 @@
+Process 0: sent 0 to Process 1
+Process 1: received 0
+Process 1: sent 1 to Process 2
+Process 2: received 1
+Process 2: sent 3 to Process 3
+Process 3: received 3
+Process 3: sent ring sum 6 back to Process 0
+Process 0: ring sum = 6
