@@ -35,3 +35,9 @@ Evidence:
   Q3_Performance_Analyzer/results/machine_info.txt
   Q3_Performance_Analyzer/figures/
 Status: PASS - generated 9 measured CSV rows and validated 9 PNG plots
+
+Build_and_validation:
+  make all
+  python3 test_assignment.py
+  ./run_mpi_tests.sh
+Status: PASS - all four MPI executables compiled; validation found 9 performance rows
