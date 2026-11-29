@@ -26,3 +26,12 @@ Commands:
   mpirun --oversubscribe -np 4 Q2_Collective_Operations/2B_mpi_reduce
 Evidence: screenshots/2B_mpi_reduce_np4.txt
 Status: PASS - rank 0 received sums 3 and 10 for 2 and 4 processes
+
+3_performance_analyzer
+Command:
+  python3 Q3_Performance_Analyzer/src/performance_analyzer.py --sizes 100,200,400 --processes 1,2,4 --repetitions 3
+Evidence:
+  Q3_Performance_Analyzer/results/performance_results.csv
+  Q3_Performance_Analyzer/results/machine_info.txt
+  Q3_Performance_Analyzer/figures/
+Status: PASS - generated 9 measured CSV rows and validated 9 PNG plots

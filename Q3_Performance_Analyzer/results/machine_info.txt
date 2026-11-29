@@ -1,0 +1,4 @@
+Python: 3.12.3
+Platform: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39
+Available logical CPU count: 8
+NumPy: 1.26.4
