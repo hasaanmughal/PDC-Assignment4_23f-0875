@@ -71,3 +71,16 @@ The analyzer writes actual measurements to
 `Q3_Performance_Analyzer/results/performance_results.csv`, machine details to
 `Q3_Performance_Analyzer/results/machine_info.txt`, and PNG plots to
 `Q3_Performance_Analyzer/figures/`.
+
+## Run All MPI Tests
+
+```bash
+cd ~/f230875-pdc_A4
+./run_mpi_tests.sh
+```
+
+To validate the repository layout and performance results:
+
+```bash
+python3 test_assignment.py
+```
