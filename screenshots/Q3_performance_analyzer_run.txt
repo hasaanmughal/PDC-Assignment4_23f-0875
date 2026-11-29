@@ -1,0 +1,12 @@
+Matrix 100x100, processes=1: serial=0.000807s, parallel=0.000807s, speedup=1.000, efficiency=1.000
+Matrix 100x100, processes=2: serial=0.000793s, parallel=0.013638s, speedup=0.058, efficiency=0.029
+Matrix 100x100, processes=4: serial=0.001052s, parallel=0.018415s, speedup=0.057, efficiency=0.014
+Matrix 200x200, processes=1: serial=0.006699s, parallel=0.006699s, speedup=1.000, efficiency=1.000
+Matrix 200x200, processes=2: serial=0.006716s, parallel=0.021089s, speedup=0.318, efficiency=0.159
+Matrix 200x200, processes=4: serial=0.006656s, parallel=0.029069s, speedup=0.229, efficiency=0.057
+Matrix 400x400, processes=1: serial=0.043538s, parallel=0.043538s, speedup=1.000, efficiency=1.000
+Matrix 400x400, processes=2: serial=0.043084s, parallel=0.051196s, speedup=0.842, efficiency=0.421
+Matrix 400x400, processes=4: serial=0.041576s, parallel=0.067373s, speedup=0.617, efficiency=0.154
+Saved CSV: /home/dell/f230875-pdc_A4/Q3_Performance_Analyzer/results/performance_results.csv
+Saved machine information: /home/dell/f230875-pdc_A4/Q3_Performance_Analyzer/results/machine_info.txt
+Saved plots in: /home/dell/f230875-pdc_A4/Q3_Performance_Analyzer/figures
