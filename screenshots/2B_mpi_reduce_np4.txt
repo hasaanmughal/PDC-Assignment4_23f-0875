@@ -1,0 +1,4 @@
+Process 0: reduced sum = 10 from 4 processes
+Process 1: contributed 2
+Process 2: contributed 3
+Process 3: contributed 4

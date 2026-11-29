@@ -19,3 +19,10 @@ Commands:
   mpirun --oversubscribe -np 4 Q2_Collective_Operations/2A_mpi_broadcast
 Evidence: screenshots/2A_mpi_broadcast_np4.txt
 Status: PASS - process 0 broadcast 100 successfully to every process
+
+2B_mpi_reduce: 2 and 4 processes
+Commands:
+  mpirun --oversubscribe -np 2 Q2_Collective_Operations/2B_mpi_reduce
+  mpirun --oversubscribe -np 4 Q2_Collective_Operations/2B_mpi_reduce
+Evidence: screenshots/2B_mpi_reduce_np4.txt
+Status: PASS - rank 0 received sums 3 and 10 for 2 and 4 processes
